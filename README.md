@@ -27,3 +27,15 @@ This repository includes a `Dockerfile` and `vercel.json` (`"framework": "contai
     src/skillgap/service  scoring, roadmap generation, storage
     src/skillgap/web      controller, HTML renderer, SVG radar chart, CSS
     src/skillgap/Main.java
+
+## Languages
+| Language | Files | Bytes | Percentage |
+| :--- | ---: | ---: | ---: |
+| Java | 22 | 49,178 | 85.56% |
+| CSS | 1 | 5,600 | 9.74% |
+| Markdown | 1 | 1,556 | 2.71% |
+| Dockerfile | 1 | 437 | 0.76% |
+| Batchfile | 1 | 274 | 0.48% |
+| Shell | 1 | 232 | 0.40% |
+| JSON | 1 | 85 | 0.15% |
+| Other (`.gitignore`, `.dockerignore`) | 2 | 118 | 0.20% |
